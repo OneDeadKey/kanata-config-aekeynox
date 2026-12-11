@@ -21,7 +21,7 @@
   rdo C-z
 ))
 (defalias
-  cls C-z
+  cls C-w
 
   0 0
   1 1
